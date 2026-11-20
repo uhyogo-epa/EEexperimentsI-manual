@@ -154,11 +154,21 @@ V = E - rI
 
 本実験では，鉛筆で紙に描いた線の抵抗を測定します。鉛筆の線は一見ただの黒い跡に見えますが，実際には電気を通す性質をもっています。これは，鉛筆の芯に含まれる炭素材料の黒鉛（グラファイト）が導電性を持つためです。
 
-炭素には，ダイヤモンド・グラファイト・グラフェン・カーボンナノチューブなど多様な同素体が存在します（\cref{fig:tester-carbon}）。これらはすべて炭素原子だけからなりますが，原子の結合の仕方が異なるために性質が大きく変化します。たとえばダイヤモンドは電気を通さない絶縁体である一方，グラファイトやグラフェンは良好な導電性を示します。
+炭素には，グラファイト（黒鉛）・ダイヤモンド・フラーレン（C\textsubscript{60}）・カーボンナノチューブ・グラフェンといった多様な同素体や，原子が規則正しく並んでいないアモルファスカーボンなど，さまざまな形態があります（\cref{fig:tester-carbon}）~\cite{tester-deng}。これらはすべて炭素原子だけからなりますが，原子の結合の仕方が異なるために性質が大きく変化します。たとえばダイヤモンドは電気を通さない絶縁体である一方，グラファイトやグラフェンは良好な導電性を示します。
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=0.8\linewidth]{tester_carbon.jpg}
+  \setlength{\tabcolsep}{6pt}%
+  \begin{tabular}{ccc}
+    \includegraphics[height=30mm]{tester_carbon_graphite.pdf} &
+    \includegraphics[height=30mm]{tester_carbon_diamond.pdf} &
+    \includegraphics[height=30mm]{tester_carbon_c60.pdf} \\
+    (a) グラファイト & (b) ダイヤモンド & (c) フラーレン（C\textsubscript{60}） \\[3mm]
+    \includegraphics[height=24mm]{tester_carbon_nanotube.pdf} &
+    \includegraphics[height=24mm]{tester_carbon_graphene.pdf} &
+    \includegraphics[height=30mm]{tester_carbon_amorphous.pdf} \\
+    (d) カーボンナノチューブ & (e) グラフェン & (f) アモルファスカーボン
+  \end{tabular}
   \caption{いろいろな炭素材料}
   \label{fig:tester-carbon}
 \end{figure}
@@ -456,6 +466,9 @@ V = E - rI
 % ------------------------------------------------------------
 % 参考文献（キーはテーマ名で始める。番号はテーマごとに 1 から）
 \begin{thebibliography}{9}
+  \bibitem{tester-deng}
+    X. Deng, Y. Li：Graphene-Based Materials: Structure and Properties，Templated Fabrication of Graphene-Based Materials for Energy Applications，Chapter~1，pp.~1--24，Wiley-VCH（2022），
+    \url{https://doi.org/10.1002/9783527822089.ch1}
   \bibitem{tester-sousa}
     M. C. Sousa, J. W. Buchanan：Observational Models of Graphite Pencil Materials，Computer Graphics Forum，Vol.~19，pp.~27--49（2000），Table~2より抜粋
 \end{thebibliography}
