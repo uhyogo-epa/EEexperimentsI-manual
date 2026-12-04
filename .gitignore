@@ -8,4 +8,5 @@
 *.pdf
 !contents/**/figures/*.pdf
 !slides/**/*.pdf
+!handouts/**/*.pdf
 !examples/**/*.pdf
