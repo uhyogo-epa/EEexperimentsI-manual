@@ -8,6 +8,7 @@
   slides/<key>/    説明資料。同じ名前の .pptx と .pdf は1行にまとまる
   handouts/<key>/  配布物（Word の様式など）
   examples/<key>/  レポート例（同じ名前の .docx と .pdf は1行にまとまる）
+  instructor/<key>/ 教員用の資料（採点・チェックの手引きなど）
   例: slides/01_tester/直流回路_説明.pptx，slides/01_tester/直流回路_説明.pdf
 """
 import argparse
@@ -229,6 +230,7 @@ def main():
                     docs.append(d)
             docs += site.folder("handouts", key, "配布物")
             docs += site.folder("examples", key, "レポート例")
+            docs += site.folder("instructor", key, "教員用")
         if docs:
             tid = key.replace("_", "-")
             short = title.replace("を用いた電子回路", "").replace("実験レポート作成方法", "レポート作成方法")
